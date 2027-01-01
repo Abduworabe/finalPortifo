@@ -306,7 +306,7 @@
     if (!log) return;
     const div = document.createElement("div");
     div.className = `msg ${role === "user" ? "msg-user" : "msg-ai"}`;
-    const label = role === "user" ? "VISITOR" : "ABDILKERIM.TWIN";
+    const label = role === "user" ? "VISITOR" : "PORTFOLIO.AI";
     div.innerHTML = `<span class="msg-label">${label}</span><div>${text}</div>`;
     log.appendChild(div);
     log.scrollTop = log.scrollHeight;
@@ -322,7 +322,7 @@
     );
     const reply = match
       ? match.answer
-      : "Good question! Ask about Abdilkerim's background, why he chose English + AI/LLM, his top projects (QuraApp, LangGraph agent, offline apps), his 4–5 hr/week mentoring plan, the Rule of 25, or how to connect on GitHub.";
+      : "Good question! Try asking about Abdilkerim's background, tech stack, AI & LLM projects, offline mobile/CI-CD work, availability, or how to connect on GitHub.";
 
     setTimeout(() => appendMsg("ai", reply), 180);
   }
@@ -344,7 +344,7 @@
 
     appendMsg(
       "ai",
-      "Welcome! I'm Abdilkerim's interactive 2030 portfolio twin. Click a prompt below or type any question about his engineering work, AI/LLM goals, or mentoring plan."
+      "Welcome! I'm an interactive portfolio assistant. Select a prompt below or type any question about Abdilkerim's background, tech stack, projects, or availability."
     );
 
     $("#terminal-form")?.addEventListener("submit", (e) => {
@@ -361,12 +361,12 @@
      ------------------------------------------------------------------------ */
   const commands = [
     { label: "Jump to Hero / Top", hint: "#hero", action: () => location.hash = "#hero" },
-    { label: "Jump to About & Roadmap", hint: "#about", action: () => location.hash = "#about" },
-    { label: "Jump to Shipped Systems", hint: "#projects", action: () => location.hash = "#projects" },
+    { label: "Jump to About & Trajectory", hint: "#about", action: () => location.hash = "#about" },
+    { label: "Jump to Featured Projects", hint: "#projects", action: () => location.hash = "#projects" },
     { label: "Filter: AI & Agents", hint: "filter", action: () => { setFilter("ai"); location.hash = "#projects"; } },
     { label: "Filter: Mobile & Offline", hint: "filter", action: () => { setFilter("mobile"); location.hash = "#projects"; } },
-    { label: "Jump to Capability Matrix", hint: "#skills", action: () => location.hash = "#skills" },
-    { label: "Open AI Twin Terminal", hint: "#terminal", action: () => { location.hash = "#terminal"; setTimeout(() => $("#terminal-input")?.focus(), 350); } },
+    { label: "Jump to Technical Stack", hint: "#skills", action: () => location.hash = "#skills" },
+    { label: "Open Portfolio Assistant", hint: "#terminal", action: () => { location.hash = "#terminal"; setTimeout(() => $("#terminal-input")?.focus(), 350); } },
     { label: "Switch Language (EN / አማ)", hint: "i18n", action: () => applyLang(currentLang === "en" ? "am" : "en") },
     { label: "Toggle Dark / Light Theme", hint: "theme", action: () => applyTheme(currentTheme === "dark" ? "light" : "dark") },
     { label: "Copy GitHub URL", hint: "copy", action: () => copyText("https://github.com/Abduworabe", "GitHub URL copied!") },
@@ -616,8 +616,8 @@
     );
     $("#copy-pitch-btn")?.addEventListener("click", () =>
       copyText(
-        "Abdilkerim Juhar — Graduating Software Engineering student in Ethiopia building full-stack web apps, 100% offline-first mobile apps (192+ lessons, 308+ PDF pages), and AI/LLM agent systems. GitHub: https://github.com/Abduworabe",
-        "Bio pitch copied to clipboard!"
+        "Abdilkerim Juhar — Software Engineer building scalable full-stack web apps, offline-first React Native Android suites with CI/CD automation, and autonomous AI/LLM agent systems. GitHub: https://github.com/Abduworabe",
+        "Summary copied to clipboard!"
       )
     );
 
