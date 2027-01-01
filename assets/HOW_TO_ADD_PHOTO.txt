@@ -1,0 +1,8 @@
+Place your portrait photo in this folder named:
+
+  profile.jpg
+
+(For example: C:\Users\STUDENT\.gemini\antigravity\scratch\finalPortifo-2030\assets\profile.jpg)
+
+It will automatically appear inside the glowing 2030 holographic portrait frame in the Hero section (cropped cleanly with object-fit: cover and object-position: center top).
+Recommended: square or vertical portrait (at least 600x750px), JPG/PNG/WebP.

@@ -101,46 +101,55 @@
           </div>
         </div>
 
-        <!-- Engineering Metrics HUD -->
-        <aside class="hero-hud reveal" aria-label="Engineering overview">
-          <div class="hud-card glass spotlight">
-            <div class="hud-header mono">
-              <span class="hud-dots"><i></i><i></i><i></i></span>
-              <span>ENGINEER.PROFILE // v2.0</span>
-              <span class="hud-live">ONLINE</span>
+        <!-- Stunning 2030 Holographic Portrait Showcase & Telemetry -->
+        <aside class="hero-hud reveal" aria-label="Portrait and engineering overview">
+          <div class="portrait-stage">
+            <div class="portrait-orbit" aria-hidden="true"></div>
+            <div class="portrait-halo" aria-hidden="true"></div>
+
+            <div class="portrait-frame glass spotlight" id="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Abdilkerim Juhar — Software Engineer"
+                class="portrait-img"
+                loading="eager"
+                onerror="this.style.display='none'; document.getElementById('portrait-fallback').style.display='grid';"
+              />
+              <div class="portrait-fallback" id="portrait-fallback" aria-hidden="true">
+                <div class="fallback-core">
+                  <span class="fallback-initials">AJ</span>
+                  <span class="fallback-sub mono">SOFTWARE ENGINEER</span>
+                  <span class="fallback-hint mono">assets/profile.jpg</span>
+                </div>
+              </div>
+              <div class="portrait-vignette" aria-hidden="true"></div>
+              <div class="portrait-caption glass">
+                <span class="pulse-dot"></span>
+                <span class="mono">Abdilkerim Juhar • SE</span>
+              </div>
             </div>
-            <div class="hud-stats">
-              <div class="hud-stat">
-                <span class="stat-value">7+</span>
-                <span class="stat-label" data-i18n="stat_apps">Production Systems</span>
-              </div>
-              <div class="hud-stat">
-                <span class="stat-value">190+</span>
-                <span class="stat-label" data-i18n="stat_media">Offline Media Modules</span>
-              </div>
-              <div class="hud-stat">
-                <span class="stat-value">300+</span>
-                <span class="stat-label" data-i18n="stat_docs">Rendered Doc Pages</span>
-              </div>
-              <div class="hud-stat">
-                <span class="stat-value">4+</span>
-                <span class="stat-label" data-i18n="stat_langs">Supported Locales</span>
-              </div>
+
+            <div class="float-badge fb-top glass mono">⚡ Full-Stack</div>
+            <div class="float-badge fb-mid glass mono">🤖 AI &amp; LLMs</div>
+            <div class="float-badge fb-bot glass mono">ET • UTC+3</div>
+          </div>
+
+          <div class="hud-dock glass spotlight">
+            <div class="dock-stat">
+              <strong class="stat-value">7+</strong>
+              <span data-i18n="stat_apps">Production Systems</span>
             </div>
-            <div class="hud-focus">
-              <div class="focus-row mono">
-                <span data-i18n="hud_focus_label">CURRENT_FOCUS</span>
-                <span class="cyan">2026–2030</span>
-              </div>
-              <p class="focus-text" data-i18n="hud_focus_val">Full-Stack Architecture • Mobile Engineering • AI &amp; LLMs</p>
-              <div class="progress-track" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
-                <div class="progress-fill" style="width:82%"></div>
-              </div>
-              <div class="focus-meta mono">
-                <span>Web ✓</span>
-                <span>Mobile &amp; CI/CD ✓</span>
-                <span>AI Agents →</span>
-              </div>
+            <div class="dock-stat">
+              <strong class="stat-value">190+</strong>
+              <span data-i18n="stat_media">Offline Media</span>
+            </div>
+            <div class="dock-stat">
+              <strong class="stat-value">300+</strong>
+              <span data-i18n="stat_docs">Doc Pages</span>
+            </div>
+            <div class="dock-stat">
+              <strong class="stat-value">4+</strong>
+              <span data-i18n="stat_langs">Locales</span>
             </div>
           </div>
         </aside>
