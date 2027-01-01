@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdilkerim Juhar — 2030 Portfolio | Software Engineer &amp; AI Builder</title>
+  <meta name="description" content="Abdilkerim Juhar — Graduating Software Engineering student in Ethiopia building full-stack web apps, offline-first mobile apps, and AI/LLM agent systems." />
+  <meta property="og:title" content="Abdilkerim Juhar — Software Engineer & AI Builder" />
+  <meta property="og:description" content="Full-Stack • Offline-First Mobile • AI & LLM Agents • Community Mentor" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#030612" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300e5ff'/%3E%3Cstop offset='50%25' stop-color='%237c5cff'/%3E%3Cstop offset='100%25' stop-color='%2310f5a0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23050816'/%3E%3Cpath d='M32 10L50 48H42L32 26L22 48H14L32 10Z' fill='url(%23g)'/%3E%3Ccircle cx='32' cy='43' r='4.5' fill='%2310f5a0'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Ethiopic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient 2030 Spatial Backdrop -->
+  <div class="aurora" aria-hidden="true">
+    <div class="aurora-blob blob-1"></div>
+    <div class="aurora-blob blob-2"></div>
+    <div class="aurora-blob blob-3"></div>
+    <div class="grid-overlay"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- Interactive 3D Neural Constellation Canvas -->
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Glass Navbar -->
+  <header class="navbar-wrap">
+    <nav class="navbar glass" aria-label="Primary navigation">
+      <a href="#hero" class="brand" aria-label="Abdilkerim Juhar Home">
+        <span class="brand-mark">AJ</span>
+        <span class="brand-text">Abdilkerim<span class="accent">.2030</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" data-i18n="nav_about">About</a></li>
+        <li><a href="#projects" data-i18n="nav_projects">Systems</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">Matrix</a></li>
+        <li><a href="#terminal" data-i18n="nav_ai">AI Twin</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Connect</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-pill" id="cmd-trigger" type="button" title="Command Palette (Ctrl+K)" aria-label="Open Command Palette">
+          <span class="mono">⌘K</span>
+        </button>
+        <button class="icon-pill" id="lang-toggle" type="button" title="Switch language (EN / አማ)" aria-label="Switch language">
+          <span id="lang-label">አማ</span>
+        </button>
+        <button class="icon-pill" id="theme-toggle" type="button" title="Toggle theme" aria-label="Toggle light and dark theme">
+          <svg id="theme-icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="theme-icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        </button>
+        <button class="icon-pill menu-btn" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge glass">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_badge">Open for AI/LLM Scholarships &amp; Global Engineering</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="eyebrow mono" data-i18n="hero_eyebrow">// ETHIOPIA • CLASS OF 2027</span>
+            <span class="gradient-name">Abdilkerim<br />Juhar</span>
+          </h1>
+
+          <div class="role-line mono">
+            <span class="prompt">&gt;</span>
+            <span id="typewriter">Software Engineer</span><span class="cursor" aria-hidden="true">_</span>
+          </div>
+
+          <p class="hero-lead" data-i18n="hero_lead">
+            Graduating Software Engineering student crafting full-stack web platforms, 100% offline-first mobile apps, and autonomous AI/LLM agent systems—driven by the belief that <strong>we go further together</strong>.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="cta_explore">Explore Systems</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <button type="button" class="btn btn-glass" id="open-ai-hero">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L15 8.5L22 9.5L17 14.5L18.2 21.5L12 18.2L5.8 21.5L7 14.5L2 9.5L9 8.5L12 2Z"/></svg>
+              <span data-i18n="cta_ai">Ask AI Twin</span>
+            </button>
+            <a href="https://github.com/Abduworabe" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Live Telemetry HUD Card -->
+        <aside class="hero-hud reveal" aria-label="Developer telemetry">
+          <div class="hud-card glass spotlight">
+            <div class="hud-header mono">
+              <span class="hud-dots"><i></i><i></i><i></i></span>
+              <span>PROFILE.SYS // 2030</span>
+              <span class="hud-live">LIVE</span>
+            </div>
+            <div class="hud-stats">
+              <div class="hud-stat">
+                <span class="stat-value" data-count="7">7</span>
+                <span class="stat-label" data-i18n="stat_apps">Shipped Systems</span>
+              </div>
+              <div class="hud-stat">
+                <span class="stat-value" data-count="192">192+</span>
+                <span class="stat-label" data-i18n="stat_lessons">Offline Audio Lessons</span>
+              </div>
+              <div class="hud-stat">
+                <span class="stat-value" data-count="308">308+</span>
+                <span class="stat-label" data-i18n="stat_pages">Bundled PDF Pages</span>
+              </div>
+              <div class="hud-stat">
+                <span class="stat-value">4–5h</span>
+                <span class="stat-label" data-i18n="stat_mentor">Weekly Mentoring</span>
+              </div>
+            </div>
+            <div class="hud-focus">
+              <div class="focus-row mono">
+                <span data-i18n="hud_focus_label">ACTIVE_MISSION</span>
+                <span class="cyan">2027-06-23</span>
+              </div>
+              <p class="focus-text" data-i18n="hud_focus_val">English Communication → AI &amp; LLM Graduate Research</p>
+              <div class="progress-track" role="progressbar" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100">
+                <div class="progress-fill"></div>
+              </div>
+              <div class="focus-meta mono">
+                <span>LaunchPad #001 ✓</span>
+                <span>Full-Stack Base ✓</span>
+                <span>3h/day</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <a href="#about" class="scroll-cue mono" aria-label="Scroll to About section">
+        <span>SCROLL</span>
+        <i class="scroll-line"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT & JOURNEY BENTO -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag mono">01 // IDENTITY</span>
+          <h2 class="section-title" data-i18n="about_title">Engineering with Purpose &amp; Vision</h2>
+          <p class="section-sub" data-i18n="about_sub">From foundational full-stack development in Ethiopia to building resilient offline apps and preparing for global AI &amp; LLM research.</p>
+        </div>
+
+        <div class="bento-about">
+          <article class="bento-card glass spotlight span-2 reveal">
+            <div class="card-kicker mono" data-i18n="about_k1">BIO &amp; FOUNDATION</div>
+            <h3 data-i18n="about_h1">Graduating Software Engineer &amp; AI Builder</h3>
+            <p data-i18n="about_p1">
+              I'm <strong>Abdilkerim Juhar</strong>, a graduating Software Engineering student based in Ethiopia. I built my full-stack foundation across university coursework, Udemy, and Evangadi's Full-Stack Web Application Development track (2024)—and shipped real production-grade mobile apps serving Ethiopian learners in Amharic, Afaan Oromoo, Halaba, Arabic, and English.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Addis Ababa / Ethiopia</span>
+              <span class="chip">GC Software Engineering</span>
+              <span class="chip">Evangadi LaunchPad #001</span>
+              <span class="chip">English • አማርኛ • Arabic</span>
+            </div>
+          </article>
+
+          <article class="bento-card glass spotlight reveal">
+            <div class="card-kicker mono" data-i18n="about_k2">WHY ENGLISH + AI</div>
+            <h3 data-i18n="about_h2">The Multiplier Skill</h3>
+            <p data-i18n="about_p2">
+              In global software engineering, coding alone is no longer enough. Mastering spoken and written English unlocks international AI/LLM scholarships, remote teams, research presentations, and leadership.
+            </p>
+          </article>
+
+          <article class="bento-card glass spotlight reveal">
+            <div class="card-kicker mono" data-i18n="about_k3">COMMUNITY</div>
+            <h3 data-i18n="about_h3">We Go Further Together</h3>
+            <p data-i18n="about_p3">
+              Committed to giving back <strong>4–5 hours every week</strong>—guiding beginners starting full-stack web development, debugging projects, and tutoring elementary students to build strong foundations.
+            </p>
+          </article>
+
+          <article class="bento-card glass spotlight span-2 reveal">
+            <div class="card-kicker mono" data-i18n="about_k4">ROADMAP // 2024 → 2030</div>
+            <div class="timeline" id="timeline-container"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED SYSTEMS / PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag mono">02 // SHIPPED_SYSTEMS</span>
+          <h2 class="section-title" data-i18n="proj_title">Built for Real Impact</h2>
+          <p class="section-sub" data-i18n="proj_sub">Filter by domain and click any system to inspect architecture, metrics, and stack.</p>
+        </div>
+
+        <div class="filter-bar glass reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="f_all">All</button>
+          <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false" data-i18n="f_ai">AI &amp; Agents</button>
+          <button class="filter-btn" data-filter="mobile" role="tab" aria-selected="false" data-i18n="f_mobile">Mobile &amp; Offline</button>
+          <button class="filter-btn" data-filter="cloud" role="tab" aria-selected="false" data-i18n="f_cloud">Cloud &amp; Data</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false" data-i18n="f_web">3D &amp; Web</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS MATRIX & RADAR -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag mono">03 // CAPABILITY_MATRIX</span>
+          <h2 class="section-title" data-i18n="skills_title">Full-Stack Depth Meets AI Velocity</h2>
+          <p class="section-sub" data-i18n="skills_sub">A balanced generalist stack engineered for the 2030 AI-native landscape.</p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="radar-card glass spotlight reveal">
+            <div class="card-kicker mono">SKILL_TOPOLOGY.SVG</div>
+            <div id="radar-wrap" aria-label="Skill proficiency radar chart"></div>
+          </div>
+          <div class="skills-groups reveal" id="skills-groups"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE AI TWIN TERMINAL -->
+    <section id="terminal" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag mono">04 // INTERACTIVE_AI_TWIN</span>
+          <h2 class="section-title" data-i18n="ai_title">Ask Abdilkerim's Portfolio Twin</h2>
+          <p class="section-sub" data-i18n="ai_sub">Instant interactive Q&amp;A for recruiters, Evangadi reviewers, and scholarship committees. Zero latency, 100% client-side.</p>
+        </div>
+
+        <div class="terminal-card glass spotlight reveal">
+          <div class="terminal-header mono">
+            <span class="hud-dots"><i></i><i></i><i></i></span>
+            <span>abdilkerim-twin@2030:~$ interactive-session</span>
+            <span class="hud-live">ONLINE</span>
+          </div>
+
+          <div class="terminal-log" id="terminal-log" aria-live="polite"></div>
+
+          <div class="quick-prompts" id="quick-prompts"></div>
+
+          <form class="terminal-form" id="terminal-form">
+            <span class="prompt mono">&gt;</span>
+            <input
+              type="text"
+              id="terminal-input"
+              autocomplete="off"
+              placeholder="Ask about background, AI/LLM goals, projects, mentoring, or contact..."
+              data-i18n-placeholder="ai_placeholder"
+              aria-label="Ask a question about Abdilkerim"
+            />
+            <button type="submit" class="btn btn-primary btn-sm" data-i18n="ai_send">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT / FOOTER -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card glass spotlight reveal">
+          <div class="contact-left">
+            <span class="section-tag mono">05 // TRANSMIT_SIGNAL</span>
+            <h2 class="section-title" data-i18n="contact_title">Let's Build the Future Together</h2>
+            <p class="section-sub" data-i18n="contact_sub">
+              Available for AI/LLM scholarship programs, remote full-stack &amp; mobile collaborations, and mentoring beginners starting their software engineering journey.
+            </p>
+            <div class="hero-ctas">
+              <a href="https://github.com/Abduworabe" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                GitHub @Abduworabe ↗
+              </a>
+              <button type="button" class="btn btn-glass" id="copy-github-btn">
+                <span data-i18n="copy_gh">Copy GitHub URL</span>
+              </button>
+              <button type="button" class="btn btn-ghost" id="copy-pitch-btn">
+                <span data-i18n="copy_pitch">Copy Bio Pitch</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-right mono">
+            <div class="signal-row"><span>LOCATION</span><span>Ethiopia (EAT / UTC+3)</span></div>
+            <div class="signal-row"><span>STATUS</span><span class="emerald">● Open to Opportunities</span></div>
+            <div class="signal-row"><span>TRACK</span><span>SE → AI &amp; LLM (2027)</span></div>
+            <div class="signal-row"><span>MENTORING</span><span>4–5 hrs/week</span></div>
+            <div class="signal-row"><span>DEPLOY</span><span>Pages / Vercel / Netlify</span></div>
+          </div>
+        </div>
+
+        <footer class="footer mono">
+          <span>© 2026–2030 Abdilkerim Juhar • We Go Further Together</span>
+          <a href="#hero">↑ Back to Orbit</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel glass">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">✕</button>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Command Palette (Ctrl+K / Cmd+K) -->
+  <div class="modal-backdrop" id="cmd-modal" hidden role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="cmd-panel glass">
+      <div class="cmd-input-row">
+        <span class="mono cyan">&gt;</span>
+        <input type="text" id="cmd-input" placeholder="Type a command or jump to section..." autocomplete="off" />
+        <button class="icon-pill mono" id="cmd-close" type="button">ESC</button>
+      </div>
+      <div class="cmd-list" id="cmd-list"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast glass mono" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
